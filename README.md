@@ -85,7 +85,7 @@ HAQOOQ is a multilingual legal-information and personal-safety application desig
 - 🛡️ Safety check-in functionality.
 - 👩‍⚖️ Demonstration lawyer directory and consultation workflow.
 
-**Technology:** Flutter · Material 3 · Node.js · Express.js · Gemini API
+**Technology:** Kotlin · Material 3 · Node.js · Express.js · Gemini API
 
 **Collaboration:** Muhammad Aqib Tayyab
 
