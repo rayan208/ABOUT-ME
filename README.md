@@ -1,18 +1,27 @@
+# 👋 Assalam-o-Alaikum, I'm Rayan Siddiqui
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Rayan%20Siddiqui&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BS%20IT%20Student%20%7C%20Blockchain%20%26%20.NET%20Developer&descAlignY=60&descSize=20" alt="Rayan Siddiqui banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Rayan%20Siddiqui&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Blockchain%20%7C%20Web3%20%7C%20.NET%20Developer&descAlignY=60&descSize=19" width="100%" />
 
-<img src="https://github.com/rayan208.png" width="150" style="border-radius:50%" alt="Rayan Siddiqui" />
+<a href="https://github.com/rayan208">
+<img src="https://github.com/rayan208.png" width="145" style="border-radius:50%;" alt="Rayan Siddiqui"/>
+</a>
 
-### 👋 Assalam-o-Alaikum, I'm Rayan
+### BS Information Technology Student | Blockchain & Web3 Developer
 
-<a href="https://github.com/rayan208"><img src="https://img.shields.io/badge/GitHub-rayan208-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://linkedin.com/in/rayansiddiqui-46825a377"><img src="https://img.shields.io/badge/LinkedIn-Rayan%20Siddiqui-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:rayansiddiqui208@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Decentralized+Applications;Exploring+Blockchain+%26+Web3;Developing+with+C%23+%26+ASP.NET+Core;Learning+Smart+Contract+Security;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" />
 
-<img src="https://img.shields.io/badge/📍_Multan,_Pakistan-1F2937?style=flat-square" alt="Location" />
-<img src="https://img.shields.io/badge/🎓_NUML_Multan-2023–2027-2563EB?style=flat-square" alt="Education" />
-<img src="https://img.shields.io/badge/🗣️_Urdu_(Native)_·_English_(Conversational)-7C3AED?style=flat-square" alt="Languages" />
+<p>
+<a href="https://github.com/rayan208"><img src="https://img.shields.io/badge/GitHub-rayan208-181717?style=for-the-badge&logo=github" /></a>
+<a href="https://linkedin.com/in/rayansiddiqui-46825a377"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+<a href="mailto:rayansiddiqui208@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.instagram.com/nucis._.graphy/"><img src="https://img.shields.io/badge/Instagram-Nucis%20Graphy-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+</p>
+
+<img src="https://img.shields.io/badge/📍-Multan%2C%20Pakistan-1F2937?style=flat-square" />
+<img src="https://img.shields.io/badge/🎓-NUML%20Multan-2563EB?style=flat-square" />
+<img src="https://img.shields.io/badge/Status-Undergraduate%20Student-success?style=flat-square" />
 
 </div>
 
@@ -20,123 +29,216 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **BS Information Technology** student at the **National University of Modern Languages (NUML), Multan Campus** (2023 – 2027, CGPA 3.36). My focus is **C#, ASP.NET Core MVC, Solidity, and blockchain technologies**.
+I'm a **BS Information Technology student** at the National University of Modern Languages (NUML), Multan Campus, Pakistan (2023–2027), with a **CGPA of 3.49 after my 6th semester**.
 
-I'm passionate about **Blockchain and Web3 development**, and I'm building a strong **.NET backend foundation** to go with it. My longer-term interest is **Web3 security and blockchain engineering**. I learn mostly by building projects and trying to understand every line of code I write.
+My primary interests lie in **Blockchain Development, Web3, Smart Contracts, and Backend Engineering**. I enjoy exploring decentralized technologies and building practical applications that solve real-world problems.
 
-> 🎯 **Goal:** Blockchain / Web3 developer with solid .NET backend skills.
+Currently, I'm strengthening my backend development skills with C#, ASP.NET Core MVC, and Nethereum while exploring the Ethereum ecosystem and private blockchain infrastructure.
+
+I believe in learning by building, understanding the fundamentals, and continuously improving my development skills.
+
+### 🎯 My Focus
+
+- 🔗 Blockchain & Web3 Application Development
+- ⚡ Solidity & Smart Contract Engineering
+- 🛡️ Smart Contract Security and Testing
+- 💻 C# & ASP.NET Core Backend Development
+- 🌐 Decentralized Applications (dApps)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌾 AgriTrace+ — Final Year Project
-A **blockchain-based agricultural export traceability and compliance platform**, currently under active development as my FYP at NUML Multan.
+### 🌾 1. AgriTrace — Blockchain-Based Crop Traceability
 
-| Core Feature | What it aims to do |
-|---|---|
-| ✅ **Smart Export Compliance Engine** | Automated checking of batches against EU / USA standards |
-| ✍️ **Multi-Sig Halal Certification** | Farmer and auditor both sign on-chain, making certification tamper-resistant |
-| 📱 **Consumer QR Portal** | Scan a QR code to see the full history of a batch |
+**Final Year Project | Currently Under Development**
 
-**Tech:** `Hyperledger Besu` · `Solidity` · `Nethereum` · `C# / .NET 8` · `ASP.NET Core MVC` · `SQL Server` · `IPFS` · `QRCoder`
+AgriTrace is a blockchain-based agricultural traceability and export compliance platform designed to improve transparency, product verification, and trust in agricultural supply chains.
 
----
+The platform focuses on helping stakeholders maintain verifiable crop records and simplifying export compliance verification.
 
-### ⚖️ HAQOOQ — Multilingual Legal Guide & Safety App
-A multilingual citizen legal-information and personal-safety app for people in Pakistan, built for **Build with AI Multan 2026** (SKYRA Pakistan). Co-developed with [Muhammad Aqib Tayyab](https://github.com/AqibTayyab).
+**Key Features**
 
-- 🌐 English, Urdu (RTL), and Roman Urdu
-- 🤖 Gemini-powered AI assistant with offline legal-rights guidance
-- 🚨 Emergency SOS and Safety Check-In
-- 👩‍⚖️ Demo lawyer directory and consultation flow
+- 🌱 Agricultural batch registration and traceability.
+- 📋 Automated export compliance checking against supported standards.
+- ✍️ Multi-signature Halal certification workflow.
+- 🔐 Blockchain-based record integrity and verification.
+- 📱 QR-based crop batch information access.
+- 📦 Decentralized document storage using IPFS.
 
-**Tech:** `Flutter` · `Material 3` · `Node.js` · `Express` · `Gemini API`
-
-[![Repo](https://img.shields.io/badge/View%20Repository-HAQOOQ-6750A4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AqibTayyab/haqooq-mobile-app)
+**Technology:** Solidity · Hyperledger Besu · C# · ASP.NET Core MVC (.NET 10) · Nethereum · SQL Server · IPFS · QRCoder
 
 ---
 
-### 💸 MultiEtherSend
-A Solidity smart contract that sends Ether to **multiple addresses in a single contract-based process**.
-**Tech:** `Solidity` · `Ethereum` · `Remix IDE`
+### ⚖️ 2. HAQOOQ — Multilingual Legal Guide & Safety App
 
-### 🎓 Student Management System
-A smart-contract-based academic project for managing student-related information on-chain.
-**Tech:** `Solidity` · `Smart Contracts` · `Ethereum` · `Remix IDE`
+**Build with AI Multan 2026 | SKYRA Pakistan**
 
-### 🧭 Domain Guider
-A beginner web app that gives users information and guidance about domain names and web domains.
-**Tech:** `HTML` · `CSS` · `JavaScript`
+HAQOOQ is a multilingual legal-information and personal-safety application designed to make basic legal guidance more accessible to people in Pakistan.
+
+**Key Features**
+
+- 🌐 English, Urdu (RTL), and Roman Urdu support.
+- 🤖 Gemini-powered AI legal information assistant.
+- 📚 Offline legal-rights guidance.
+- 🚨 Emergency SOS functionality.
+- 🛡️ Safety check-in functionality.
+- 👩‍⚖️ Demonstration lawyer directory and consultation workflow.
+
+**Technology:** Flutter · Material 3 · Node.js · Express.js · Gemini API
+
+**Collaboration:** Muhammad Aqib Tayyab
 
 ---
 
-## 🛠️ Tech Stack
+### 💸 3. MultiEtherSend — Multi-Address Ether Transfer
 
-**Programming**
+A Solidity-based smart contract project that enables Ether transfers to multiple wallet addresses through a single contract-based process.
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+**Technology:** Solidity · Ethereum · Remix IDE
 
-**Web Development**
+🔗 **Repository:** [ethersender-solidity](https://github.com/rayan208/ethersender-solidity)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET_Core_MVC-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
+---
 
-**Blockchain**
+### 🎓 4. Student Management System
 
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Hyperledger Besu](https://img.shields.io/badge/Hyperledger_Besu-2F3134?style=for-the-badge&logo=hyperledger&logoColor=white)
-![Smart Contracts](https://img.shields.io/badge/Smart_Contracts-7C3AED?style=for-the-badge)
-![Nethereum](https://img.shields.io/badge/Nethereum-0EA5E9?style=for-the-badge)
+A blockchain-based academic project built using Solidity to demonstrate how student-related information can be managed through smart contracts.
 
-**Cloud, Database & Tools**
+**Technology:** Solidity · Ethereum · Smart Contracts · Remix IDE
 
-![AWS S3](https://img.shields.io/badge/AWS_S3-FF9900?style=for-the-badge&logo=amazons3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Remix IDE](https://img.shields.io/badge/Remix_IDE-1E293B?style=for-the-badge&logo=ethereum&logoColor=white)
+🔗 **Repository:** [student-management-contract](https://github.com/rayan208/student-management-contract)
+
+---
+
+### 🧭 5. Domain Guider
+
+A beginner-friendly web application designed to provide users with information and guidance about domain names and web domains.
+
+**Technology:** HTML5 · CSS3 · JavaScript
+
+🔗 **Repository:** [domain-guider-frontend](https://github.com/rayan208/domain-guider-frontend)
+
+---
+
+### 🏥 6. Hospital Management — Frontend
+
+A frontend development project focused on a hospital management interface and its user-facing components.
+
+**Technology:** HTML5 · CSS3 · JavaScript
+
+🔗 **Repository:** [HospitalManagement-Frontend](https://github.com/rayan208/HospitalManagement-Frontend)
+
+---
+
+### 🛡️ 7. Dependency Guard
+
+A project exploring software dependency management and security.
+
+**Status:** Project details and repository information to be updated.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white"/>
+</p>
+
+### Web & Backend Development
+
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/ASP.NET_Core_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+</p>
+
+### Blockchain & Web3
+
+<p>
+<img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white"/>
+<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hyperledger_Besu-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Nethereum-512BD4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white"/>
+</p>
+
+### Database, Cloud & Development Tools
+
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Remix_IDE-000000?style=for-the-badge&logo=ethereum&logoColor=white"/>
+</p>
 
 ---
 
 ## 🏆 Achievements & Activities
 
-- 🎖️ **Position Holder Scholarship** — 2025
-- 🥇 **Certificate & Prize Winner** — AWS Student Builder Group Hackathon
-- 🎬 **Executive Club** — AVS Media Team Member
+- 🎖️ **Position Holder Scholarship — 2025**
+- 🥇 **Certificate & Prize Winner — AWS Student Builder Group Hackathon**
+- 🎬 **Executive Club — AVS Media Team Member**
 
 ---
 
 ## 🎓 Education
 
-| Degree | Institution | Years | CGPA |
+| Degree | Institution | Duration | CGPA |
 |---|---|---|---|
-| **BS Information Technology** | National University of Modern Languages (NUML), Multan Campus | 2023 – 2027 | 3.36 |
+| BS Information Technology | National University of Modern Languages (NUML), Multan Campus | 2023–2027 | **3.49** |
+
+<sub>Academic record updated after the 6th semester.</sub>
 
 ---
 
-## 🌱 Currently
+## 🌱 Currently Learning & Exploring
 
-- 🔨 Building **AgriTrace+** with Hyperledger Besu, Solidity, and .NET 8
-- 📚 Learning smart contract testing with **Hardhat**
-- 🛡️ Exploring **Web3 security** as a longer-term direction
+- 🔨 Building AgriTrace using Hyperledger Besu, Solidity, and ASP.NET Core MVC (.NET 10).
+- 📚 Exploring smart contract development and testing with Hardhat.
+- 🔗 Strengthening my understanding of Ethereum and Web3 architecture.
+- 🛡️ Exploring blockchain security and smart contract vulnerabilities.
+- 💻 Improving C# and ASP.NET Core backend development skills.
 
 ---
 
-## 📊 GitHub Stats
+## 📸 Beyond Coding — Nucis Graphy
+
+Technology isn't my only interest. I'm also passionate about photography, video editing, and capturing creative moments.
+
+Through **Nucis Graphy**, I share photography and video content, exploring visual storytelling and creative editing.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rayan208&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rayan208&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
+<a href="https://www.instagram.com/nucis._.graphy/">
+<img src="https://img.shields.io/badge/Explore%20Nucis%20Graphy-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=rayan208&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Rayan's GitHub Stats"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rayan208&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=rayan208&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rayan208&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
 
 </div>
 
@@ -144,13 +246,32 @@ A beginner web app that gives users information and guidance about domain names 
 
 ## 🤝 Let's Connect
 
-I'm open to learning opportunities, internships, and collaboration on **blockchain, Web3, and .NET** projects.
+I'm always interested in learning opportunities, internships, and collaborations involving Blockchain, Web3, Smart Contracts, and .NET development.
+
+Feel free to connect or reach out!
 
 <div align="center">
 
-<a href="https://linkedin.com/in/rayansiddiqui-46825a377"><img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:rayansiddiqui208@gmail.com"><img src="https://img.shields.io/badge/Send%20an-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/rayan208">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" alt="footer" />
+<a href="https://linkedin.com/in/rayansiddiqui-46825a377">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:rayansiddiqui208@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://www.instagram.com/nucis._.graphy/">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram"/>
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%"/>
 
 </div>
